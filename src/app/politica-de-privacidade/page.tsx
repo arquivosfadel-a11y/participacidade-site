@@ -1,18 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
-
-// ─── Brand palette (mesma paleta usada em src/app/page.tsx) ──────────────────
-const C = {
-  yellow: "#F5A623",
-  green: "#8DC63F",
-  dark: "#2D2D2D",
-  hero: "#1A1A2E",
-  bg: "#FAFAFA",
-  white: "#FFFFFF",
-  muted: "#6B7280",
-} as const;
+import LegalPage, { H2, H3, P, UL, LI, Strong, Table, Box } from "@/components/legal/LegalPage";
 
 export const metadata: Metadata = {
   title: "Política de Privacidade — Participa Cidade",
@@ -20,351 +8,204 @@ export const metadata: Metadata = {
     "Como o Participa Cidade coleta, usa e protege os dados pessoais de cidadãos e gestores públicos, em conformidade com a LGPD.",
 };
 
-function SimpleHeader() {
-  return (
-    <header
-      className="sticky top-0 z-50 border-b"
-      style={{ background: `${C.white}F5`, backdropFilter: "blur(12px)", borderColor: "rgba(45,45,45,0.08)" }}
-    >
-      <div className="max-w-4xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-        <Link href="/" className="flex-shrink-0">
-          <Image
-            src="/logoparticipa2.png"
-            alt="Participa Cidade"
-            width={160}
-            height={48}
-            className="h-9 w-auto object-contain"
-            priority
-          />
-        </Link>
-        <Link
-          href="/"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold cursor-pointer transition-colors"
-          style={{ color: C.dark }}
-        >
-          <ArrowLeft size={15} />
-          Voltar ao site
-        </Link>
-      </div>
-    </header>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className="py-10 border-t" style={{ background: C.hero, borderColor: "rgba(255,255,255,0.06)" }}>
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-5">
-          <Image
-            src="/logoparticipa2.png"
-            alt="Participa Cidade"
-            width={140}
-            height={42}
-            className="h-9 w-auto object-contain"
-          />
-          <p className="text-sm text-center" style={{ color: "rgba(255,255,255,0.35)" }}>
-            Desenvolvido por{" "}
-            <a
-              href="https://www.vetechsystems.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-colors cursor-pointer"
-              style={{ color: "rgba(255,255,255,0.6)" }}
-            >
-              VETech Systems
-            </a>{" "}
-            · © 2026 Todos os direitos reservados
-          </p>
-          <div className="flex gap-5 text-xs" style={{ color: "rgba(255,255,255,0.35)" }}>
-            <Link href="/politica-de-privacidade" className="hover:text-white/60 transition-colors cursor-pointer">
-              Política de Privacidade
-            </Link>
-            <a href="#" className="hover:text-white/60 transition-colors cursor-pointer">
-              Termos de Uso
-            </a>
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
-}
-
-// ─── Blocos de conteúdo reutilizáveis ─────────────────────────────────────────
-function H2({ children }: { children: React.ReactNode }) {
-  return (
-    <h2
-      className="text-2xl sm:text-3xl font-black mt-14 mb-5 pb-3 border-b"
-      style={{ color: C.dark, borderColor: "rgba(45,45,45,0.08)" }}
-    >
-      {children}
-    </h2>
-  );
-}
-
-function H3({ children }: { children: React.ReactNode }) {
-  return (
-    <h3 className="text-lg sm:text-xl font-bold mt-8 mb-3" style={{ color: C.dark }}>
-      {children}
-    </h3>
-  );
-}
-
-function P({ children }: { children: React.ReactNode }) {
-  return (
-    <p className="text-base leading-relaxed mb-4" style={{ color: C.muted }}>
-      {children}
-    </p>
-  );
-}
-
-function UL({ children }: { children: React.ReactNode }) {
-  return (
-    <ul className="space-y-2.5 mb-6">
-      {children}
-    </ul>
-  );
-}
-
-function LI({ children }: { children: React.ReactNode }) {
-  return (
-    <li className="flex items-start gap-3 text-base leading-relaxed" style={{ color: C.muted }}>
-      <span className="mt-2.5 w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: C.yellow }} />
-      <span>{children}</span>
-    </li>
-  );
-}
-
-function Strong({ children }: { children: React.ReactNode }) {
-  return <strong style={{ color: C.dark, fontWeight: 700 }}>{children}</strong>;
-}
-
 export default function PoliticaDePrivacidade() {
   return (
-    <>
-      <SimpleHeader />
+    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="30 de novembro de 2026">
+      <H2>1. Quem cuida dos seus dados</H2>
+      <P>
+        O Participa Cidade é um aplicativo e um painel web que ligam o cidadão à prefeitura (ou à câmara municipal) da
+        sua cidade. Esta política vale para o aplicativo (Android e iOS), para o painel usado pelas equipes públicas e
+        para este site.
+      </P>
+      <UL>
+        <LI>
+          <Strong>Controladora:</Strong> a prefeitura ou câmara municipal da sua cidade que contratou o Participa
+          Cidade. É ela quem decide como as suas solicitações são atendidas e responde pelos seus dados, nos termos da
+          Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).
+        </LI>
+        <LI>
+          <Strong>Operadora:</Strong> a <Strong>Vetech Systems</Strong>, empresa que desenvolve e mantém o Participa
+          Cidade e trata os dados em nome da prefeitura, seguindo as instruções dela.
+        </LI>
+      </UL>
 
-      <main style={{ background: C.bg }} className="min-h-screen">
-        {/* Título */}
-        <div className="py-16 sm:py-20" style={{ background: C.white }}>
-          <div className="max-w-4xl mx-auto px-5 sm:px-8 text-center">
-            <div className="inline-flex items-center gap-2.5 mb-6">
-              <div className="h-px w-8" style={{ background: C.yellow }} />
-              <span className="text-xs font-bold tracking-[0.2em] uppercase" style={{ color: C.yellow }}>
-                LGPD · Lei nº 13.709/2018
-              </span>
-              <div className="h-px w-8" style={{ background: C.yellow }} />
-            </div>
-            <h1 className="font-black leading-tight" style={{ fontSize: "clamp(2rem, 4vw, 3rem)", color: C.dark }}>
-              Política de Privacidade
-            </h1>
-            <p className="text-base mt-4" style={{ color: C.muted }}>
-              Última atualização: <Strong>14 de julho de 2026</Strong>
-            </p>
-          </div>
-        </div>
+      <H2>2. Quais dados coletamos e para quê</H2>
+      <H3>2.1 Sua conta</H3>
+      <UL>
+        <LI>
+          <Strong>Nome completo, CPF, telefone, e-mail e cidade</Strong>, informados no cadastro. Servem para criar a
+          sua conta, evitar cadastros falsos ou repetidos e permitir que a prefeitura fale com você sobre as suas
+          solicitações.
+        </LI>
+        <LI>
+          <Strong>Senha</Strong>, guardada só de forma criptografada (nunca em texto). Ninguém, nem a nossa equipe,
+          consegue ver a sua senha.
+        </LI>
+        <LI>
+          <Strong>Código de verificação do telefone</Strong>, quando a verificação por SMS estiver ativa.
+        </LI>
+      </UL>
 
-        {/* Conteúdo */}
-        <article className="max-w-4xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
-          <div
-            className="rounded-3xl p-7 sm:p-12"
-            style={{ background: C.white, boxShadow: "0 4px 32px rgba(0,0,0,0.05)", border: "1px solid rgba(45,45,45,0.06)" }}
-          >
-            <H2>1. Quem somos</H2>
-            <P>
-              O Participa Cidade é uma plataforma de gestão participativa municipal desenvolvida e operada pela{" "}
-              <Strong>Vetech Systems</Strong> (&ldquo;nós&rdquo;, &ldquo;nossa empresa&rdquo;), que atua como
-              controladora dos dados pessoais tratados nesta política, nos termos da Lei Geral de Proteção de Dados
-              (Lei nº 13.709/2018 — LGPD).
-            </P>
-            <P>
-              Esta política se aplica ao aplicativo móvel Participa Cidade (Android e iOS), ao painel administrativo
-              web e ao site institucional.
-            </P>
+      <H3>2.2 Suas solicitações</H3>
+      <UL>
+        <LI>
+          <Strong>Título, descrição, fotos, endereço, bairro e a localização no mapa</Strong> (latitude e longitude)
+          do problema relatado. A localização é pedida ao celular só quando você toca para marcar o local, com a sua
+          permissão; o app não acompanha a sua localização em segundo plano. Ao receber as fotos, o sistema remove os
+          metadados gravados pela câmera (como a localização do GPS, o modelo do aparelho e a data).
+        </LI>
+        <LI>
+          <Strong>Mensagens</Strong> trocadas na conversa da solicitação entre você e a prefeitura. A conversa é
+          privada: só você e a equipe da prefeitura responsável pelo atendimento a veem, e ela nunca aparece no mural.
+        </LI>
+        <LI>
+          <Strong>Avaliação do atendimento</Strong> (nota de 1 a 5 e comentário opcional), depois que a solicitação é
+          resolvida.
+        </LI>
+        <LI>
+          <Strong>Confirmação ou contestação</Strong> da resolução, quando você confirma que o problema foi resolvido
+          ou diz que não foi.
+        </LI>
+      </UL>
 
-            <H2>2. Quais dados coletamos</H2>
+      <H3>2.3 Avisos da prefeitura</H3>
+      <P>
+        Quando a prefeitura publica avisos (Defesa Civil, saúde, obras e outros), registramos se você viu, abriu ou
+        confirmou (&ldquo;Entendi&rdquo;) cada aviso. A prefeitura recebe esses números só somados, para saber quantas
+        pessoas o aviso alcançou.
+      </P>
 
-            <H3>2.1 Dados fornecidos no cadastro</H3>
-            <UL>
-              <LI>Nome completo</LI>
-              <LI>Número de telefone (verificado por código enviado via SMS)</LI>
-              <LI>E-mail (quando aplicável ao perfil de uso)</LI>
-              <LI>Cidade de residência</LI>
-            </UL>
+      <H3>2.4 Notificações</H3>
+      <P>
+        Um <Strong>identificador de notificação</Strong> do seu celular (token de push), usado só para avisar sobre o
+        andamento das suas solicitações e novas mensagens.
+      </P>
 
-            <H3>2.2 Dados coletados no uso do aplicativo</H3>
-            <UL>
-              <LI><Strong>Fotos</Strong> anexadas ao registrar uma reclamação ou ocorrência</LI>
-              <LI>
-                <Strong>Localização geográfica</Strong> (latitude/longitude) do local da reclamação, fornecida com a
-                permissão do usuário
-              </LI>
-              <LI>
-                <Strong>Conteúdo de mensagens</Strong> trocadas no chat entre cidadão e secretaria responsável
-              </LI>
-              <LI>
-                <Strong>Token de notificação push</Strong>, usado exclusivamente para enviar alertas sobre o
-                andamento das suas reclamações
-              </LI>
-            </UL>
+      <H3>2.5 Código Rural e vitrine da agricultura familiar (quando a prefeitura adota)</H3>
+      <UL>
+        <LI>
+          <Strong>Código Rural:</Strong> dados da propriedade rural (localização, tipo, produtos, área, como chegar e
+          foto da entrada), para que serviços de emergência, saúde e manutenção de estradas encontrem a propriedade.
+          Cada informação só é compartilhada com a prefeitura se o responsável autorizar, item por item
+          (consentimento separado por campo), e a autorização pode ser retirada a qualquer momento.
+        </LI>
+        <LI>
+          <Strong>Vitrine da agricultura familiar:</Strong> com uma autorização própria e separada, a propriedade pode
+          aparecer para os moradores da cidade no app, com os produtos, as formas de venda e onde comprar. O nome de
+          exibição e o WhatsApp do produtor só aparecem se ele autorizar cada um.
+        </LI>
+      </UL>
 
-            <H3>2.3 Dados coletados automaticamente</H3>
-            <UL>
-              <LI>Data e hora de acesso</LI>
-              <LI>Informações técnicas do dispositivo, necessárias ao funcionamento do aplicativo</LI>
-            </UL>
+      <H3>2.6 Dados técnicos</H3>
+      <P>Data e hora do último acesso e informações técnicas necessárias para o app funcionar.</P>
 
-            <H2>3. Para que usamos seus dados</H2>
-            <div className="overflow-x-auto mb-6 -mx-2 px-2">
-              <table className="w-full text-sm border-collapse">
-                <thead>
-                  <tr style={{ borderBottom: `2px solid ${C.yellow}` }}>
-                    <th className="text-left py-3 pr-4 font-bold" style={{ color: C.dark }}>
-                      Finalidade
-                    </th>
-                    <th className="text-left py-3 font-bold" style={{ color: C.dark }}>
-                      Base legal (LGPD)
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["Criar e gerenciar sua conta de usuário", "Execução de contrato / procedimento preliminar"],
-                    [
-                      "Registrar e encaminhar reclamações à prefeitura ou câmara municipal",
-                      "Execução de política pública / execução de contrato",
-                    ],
-                    [
-                      "Enviar notificações sobre o andamento da sua reclamação (som e ícone no app)",
-                      "Execução de contrato",
-                    ],
-                    ["Verificar seu número de telefone no cadastro (SMS)", "Execução de contrato / segurança"],
-                    [
-                      "Exibir mapas e estatísticas públicas de forma agregada e anonimizada",
-                      "Interesse legítimo / transparência pública",
-                    ],
-                    ["Cumprir obrigações legais e responder a autoridades competentes", "Cumprimento de obrigação legal"],
-                  ].map(([finalidade, base], i) => (
-                    <tr key={i} style={{ borderBottom: "1px solid rgba(45,45,45,0.06)" }}>
-                      <td className="py-3 pr-4 leading-relaxed" style={{ color: C.muted }}>
-                        {finalidade}
-                      </td>
-                      <td className="py-3 leading-relaxed" style={{ color: C.muted }}>
-                        {base}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+      <H2>3. Quem vê os seus dados</H2>
+      <Table
+        head={["Quem", "O que vê"]}
+        rows={[
+          [
+            <Strong key="m">Moradores da cidade (mural do app)</Strong>,
+            "Depois que a solicitação é validada: título, descrição, fotos, endereço do problema e andamento. Seu nome, CPF, telefone e e-mail não aparecem no mural, e a conversa com a prefeitura também não.",
+          ],
+          [
+            <Strong key="p">Prefeitura ou câmara</Strong>,
+            "Validador, secretaria responsável (ou vereador, no modelo câmara) e prefeito veem a solicitação completa e os seus dados de contato, para atender o pedido.",
+          ],
+          [
+            <Strong key="r">Prefeitura (Código Rural)</Strong>,
+            "Só os campos da propriedade que o responsável autorizou.",
+          ],
+          [
+            <Strong key="v">Vetech Systems</Strong>,
+            "A equipe técnica acessa os dados só para manter o sistema funcionando, corrigir problemas e validar solicitações a pedido da prefeitura.",
+          ],
+        ]}
+      />
+      <P>
+        O cadastro de cidadão é feito para pessoas maiores de 18 anos. Não vendemos nem alugamos dados pessoais e não
+        usamos os seus dados para publicidade.
+      </P>
 
-            <H2>4. Com quem compartilhamos seus dados</H2>
-            <UL>
-              <LI>
-                <Strong>Prefeitura ou Câmara Municipal</Strong> da sua cidade, para que a reclamação seja atendida
-                pelo departamento responsável
-              </LI>
-              <LI>
-                <Strong>Provedores de infraestrutura técnica</Strong>, que processam dados em nosso nome sob
-                obrigação de confidencialidade:
-                <ul className="mt-2.5 ml-1 space-y-2">
-                  {[
-                    "Armazenamento de fotos (Cloudinary)",
-                    "Envio de SMS de verificação (Twilio)",
-                    "Notificações push (Google Firebase / Expo)",
-                    "Hospedagem do banco de dados e aplicação (Railway, Vercel)",
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-start gap-3 text-base leading-relaxed" style={{ color: C.muted }}>
-                      <span className="mt-2.5 w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: C.green }} />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </LI>
-            </UL>
-            <P>
-              Não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros para fins de publicidade.
-            </P>
+      <H2>4. Serviços de terceiros que usamos</H2>
+      <P>Para funcionar, o Participa Cidade usa fornecedores que tratam dados em nosso nome, com obrigação de sigilo:</P>
+      <Table
+        head={["Serviço", "Para quê", "Dados envolvidos"]}
+        rows={[
+          ["Railway", "Servidor e banco de dados do sistema", "Todos os dados descritos nesta política"],
+          ["Vercel", "Hospedagem do painel web e deste site", "Dados exibidos no painel durante o uso"],
+          ["Cloudinary", "Armazenamento das fotos", "Fotos das solicitações e das propriedades"],
+          [
+            "Expo, Google Firebase e Apple",
+            "Entrega das notificações no celular",
+            "Token de push e o texto da notificação",
+          ],
+          ["Twilio", "Envio do SMS de verificação, quando ativo", "Número de telefone e código"],
+          [
+            "OpenStreetMap e apps de mapa",
+            "Exibição de mapas e rotas (só quando você toca em \"Ver no mapa\" ou \"Como chegar\")",
+            "Local do aviso ou da solicitação",
+          ],
+        ]}
+      />
+      <P>
+        Alguns desses fornecedores guardam dados em servidores fora do Brasil. Nesses casos a transferência segue o que
+        a LGPD permite (art. 33), com contratos que exigem proteção equivalente.
+      </P>
 
-            <H2>5. Por quanto tempo guardamos seus dados</H2>
-            <P>
-              Mantemos seus dados enquanto sua conta estiver ativa e pelo período adicional necessário para cumprir
-              obrigações legais ou resolver eventuais disputas. Reclamações e seu histórico permanecem registrados
-              para fins de transparência pública e auditoria da gestão municipal, podendo ser anonimizados após esse
-              período.
-            </P>
+      <H2>5. Por quanto tempo guardamos</H2>
+      <UL>
+        <LI>Os dados da conta ficam guardados enquanto a conta estiver ativa.</LI>
+        <LI>
+          Se você pedir a exclusão da conta, apagamos seus dados pessoais. As solicitações já feitas continuam
+          registradas como histórico da gestão pública, mas sem ligação com o seu nome, CPF, telefone ou e-mail.
+        </LI>
+        <LI>
+          Alguns registros podem ser mantidos pelo tempo exigido por lei ou para defesa em processos (LGPD, art. 16).
+        </LI>
+      </UL>
 
-            <H2>6. Segurança dos dados</H2>
-            <P>Adotamos medidas técnicas e organizacionais para proteger seus dados, incluindo:</P>
-            <UL>
-              <LI>Senhas armazenadas com criptografia (hash bcrypt), nunca em texto simples</LI>
-              <LI>Conexões criptografadas (HTTPS/TLS) em todas as comunicações</LI>
-              <LI>
-                Controle de acesso por perfil de usuário (cidadão, secretário, validador, prefeito, vereador,
-                administrador)
-              </LI>
-              <LI>Limitação de tentativas de login para prevenir acessos indevidos</LI>
-            </UL>
+      <H2>6. Como protegemos</H2>
+      <UL>
+        <LI>Senhas guardadas com criptografia (bcrypt), nunca em texto.</LI>
+        <LI>Conexões criptografadas (HTTPS) em toda comunicação entre o app, o painel e o servidor.</LI>
+        <LI>Acesso por perfil: cada pessoa da prefeitura vê só o que o seu papel permite.</LI>
+        <LI>Limite de tentativas de login e encerramento das sessões antigas ao trocar a senha.</LI>
+      </UL>
 
-            <H2>7. Seus direitos como titular de dados</H2>
-            <P>Nos termos da LGPD, você tem direito a:</P>
-            <UL>
-              <LI>Confirmar a existência de tratamento dos seus dados</LI>
-              <LI>Acessar seus dados</LI>
-              <LI>Corrigir dados incompletos, inexatos ou desatualizados</LI>
-              <LI>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários</LI>
-              <LI>Solicitar a portabilidade dos seus dados</LI>
-              <LI>Revogar o consentimento, quando aplicável</LI>
-              <LI>Solicitar informações sobre com quem compartilhamos seus dados</LI>
-            </UL>
-            <P>Para exercer esses direitos, entre em contato pelo canal informado na seção 9.</P>
+      <H2>7. Seus direitos</H2>
+      <P>Pela LGPD (art. 18), você pode pedir a qualquer momento:</P>
+      <UL>
+        <LI>confirmação de que tratamos seus dados e acesso a eles;</LI>
+        <LI>correção de dados incompletos, errados ou desatualizados;</LI>
+        <LI>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;</LI>
+        <LI>portabilidade dos seus dados;</LI>
+        <LI>informação sobre com quem compartilhamos seus dados;</LI>
+        <LI>revogação de um consentimento (por exemplo, no Código Rural ou na vitrine);</LI>
+        <LI>
+          exclusão da sua conta e dos seus dados, pelo app (Perfil &gt; Excluir minha conta, na próxima versão) ou
+          pelo passo a passo da página{" "}
+          <Link href="/excluir-conta" className="underline font-semibold">
+            Excluir conta
+          </Link>
+          .
+        </LI>
+      </UL>
+      <P>Respondemos em até 15 dias. Se preferir, você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).</P>
 
-            <H2>8. Dados de menores de idade</H2>
-            <P>
-              O Participa Cidade não é direcionado a crianças e não coleta intencionalmente dados de menores de 18
-              anos sem o consentimento dos pais ou responsáveis legais.
-            </P>
+      <H2>8. Contato</H2>
+      <Box>
+        <P>
+          Para dúvidas e pedidos sobre os seus dados pessoais, escreva para <a href="mailto:contato2@vetechsystems.com.br" className="underline font-semibold">contato2@vetechsystems.com.br</a>,
+          informando seu nome, a cidade e o e-mail ou telefone da conta. Encaminhamos o pedido à prefeitura da sua
+          cidade quando for ela quem precisa decidir.
+        </P>
+      </Box>
 
-            <H2>9. Contato</H2>
-            <P>
-              Para dúvidas, solicitações relacionadas aos seus dados pessoais, ou para exercer os direitos previstos
-              na LGPD, entre em contato:
-            </P>
-            <div
-              className="rounded-2xl p-6 flex flex-col sm:flex-row gap-4 sm:gap-10 mt-2"
-              style={{ background: `${C.yellow}0E`, border: `1px solid ${C.yellow}30` }}
-            >
-              <div>
-                <div className="text-xs font-bold uppercase tracking-wide mb-1" style={{ color: C.yellow }}>
-                  E-mail
-                </div>
-                <a
-                  href="mailto:contato@vetechsystems.com.br"
-                  className="text-base font-semibold cursor-pointer"
-                  style={{ color: C.dark }}
-                >
-                  contato@vetechsystems.com.br
-                </a>
-              </div>
-              <div>
-                <div className="text-xs font-bold uppercase tracking-wide mb-1" style={{ color: C.yellow }}>
-                  Telefone
-                </div>
-                <a href="tel:+5514996114720" className="text-base font-semibold cursor-pointer" style={{ color: C.dark }}>
-                  (14) 99611-4720
-                </a>
-              </div>
-            </div>
-
-            <H2>10. Alterações nesta política</H2>
-            <P>
-              Esta política pode ser atualizada periodicamente para refletir mudanças em nossas práticas ou por
-              exigência legal. A data da última atualização estará sempre indicada no topo deste documento.
-            </P>
-          </div>
-        </article>
-      </main>
-
-      <Footer />
-    </>
+      <H2>9. Mudanças nesta política</H2>
+      <P>
+        Esta política pode ser atualizada para acompanhar mudanças no sistema ou na lei. A data da última atualização
+        fica sempre no topo da página.
+      </P>
+    </LegalPage>
   );
 }

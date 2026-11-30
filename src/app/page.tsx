@@ -974,10 +974,10 @@ function CTASection() {
               style={{ color: "rgba(45,45,45,0.7)" }}>
               <Phone size={15} /> (14) 99611-4720
             </a>
-            <a href="mailto:contato@vetechsystems.com.br"
+            <a href="mailto:contato2@vetechsystems.com.br"
               className="flex items-center gap-2 text-sm font-semibold hover:opacity-70 cursor-pointer transition-opacity"
               style={{ color: "rgba(45,45,45,0.7)" }}>
-              <Mail size={15} /> contato@vetechsystems.com.br
+              <Mail size={15} /> contato2@vetechsystems.com.br
             </a>
           </div>
         </Stagger>
@@ -1010,7 +1010,8 @@ function Footer() {
 
           <div className="flex gap-5 text-xs" style={{ color: "rgba(255,255,255,0.35)" }}>
             <a href="/politica-de-privacidade" className="hover:text-white/60 transition-colors cursor-pointer">Política de Privacidade</a>
-            <a href="#" className="hover:text-white/60 transition-colors cursor-pointer">Termos de Uso</a>
+            <a href="/termos-de-uso" className="hover:text-white/60 transition-colors cursor-pointer">Termos de Uso</a>
+            <a href="/excluir-conta" className="hover:text-white/60 transition-colors cursor-pointer">Excluir conta</a>
           </div>
         </div>
       </div>
