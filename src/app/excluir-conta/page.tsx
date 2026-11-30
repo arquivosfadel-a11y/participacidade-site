@@ -24,9 +24,9 @@ export default function ExcluirConta() {
       <H2>Como pedir</H2>
       <H3>1. Pelo aplicativo</H3>
       <P>
-        Abra o app, entre na sua conta e vá em <Strong>Perfil &gt; Excluir minha conta</Strong>. O app pede uma
-        confirmação antes de excluir. Esta opção chega na próxima versão do aplicativo; enquanto isso, use o e-mail
-        abaixo.
+        Abra o app, entre na sua conta e vá em <Strong>Perfil &gt; Excluir minha conta</Strong>. Digite sua senha e
+        confirme. A exclusão é feita na hora e você sai do app. Se a opção ainda não aparecer, atualize o aplicativo
+        na loja ou use o e-mail abaixo.
       </P>
 
       <H3>2. Por e-mail</H3>
@@ -51,8 +51,9 @@ export default function ExcluirConta() {
 
       <H2>Prazo</H2>
       <P>
-        Respondemos confirmando o recebimento em até 2 dias úteis e concluímos a exclusão em até{" "}
-        <Strong>15 dias</Strong> a partir do pedido. Avisamos por e-mail quando terminar.
+        Pelo aplicativo, a exclusão é imediata. Por e-mail, respondemos confirmando o recebimento em até 2 dias úteis
+        e concluímos a exclusão em até <Strong>15 dias</Strong> a partir do pedido. Avisamos por e-mail quando
+        terminar.
       </P>
 
       <H2>O que é apagado e o que fica</H2>
@@ -62,15 +63,21 @@ export default function ExcluirConta() {
           ["Nome, CPF, telefone, e-mail e senha", "Apagados"],
           ["Identificador de notificações do celular", "Apagado (você deixa de receber notificações)"],
           ["Registros de leitura dos avisos", "Apagados"],
-          ["Conversas com a prefeitura", "Apagadas"],
+          ["Mensagens que você escreveu nas conversas com a prefeitura", "Apagadas"],
           [
             "Solicitações que você fez, com fotos e endereço do problema",
             "Continuam como histórico da gestão pública da cidade, sem ligação com o seu nome ou contato",
           ],
-          ["Avaliações do atendimento", "Continuam só como nota nas estatísticas da prefeitura, sem identificação"],
+          ["Comentários das suas avaliações", "Apagados"],
+          ["Nota das avaliações", "Continua só como número nas estatísticas da prefeitura, sem identificação"],
+          ["Respostas da prefeitura nas conversas", "Continuam no histórico da solicitação, sem identificar você"],
           ["Dados exigidos por lei", "Podem ser guardados pelo prazo legal e depois apagados (LGPD, art. 16)"],
         ]}
       />
+      <P>
+        Fica só um registro técnico de que uma conta foi excluída (data, cidade e um código que não identifica você),
+        para controle da segurança.
+      </P>
       <P>
         Se você também quer que uma solicitação específica seja retirada do mural (por exemplo, por ter uma foto
         sensível), diga isso no e-mail.

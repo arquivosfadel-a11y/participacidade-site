@@ -98,6 +98,13 @@ export default function PoliticaDePrivacidade() {
 
       <H3>2.6 Dados técnicos</H3>
       <P>Data e hora do último acesso e informações técnicas necessárias para o app funcionar.</P>
+      <P>
+        <Strong>Registro de acessos para segurança:</Strong> para detectar uso indevido, o sistema registra cada acesso
+        com data e hora, a tela ou função usada, o resultado, o tipo de perfil, um código que não revela quem você é,
+        o tipo de aplicativo e o endereço IP mascarado (só o começo, por exemplo 177.223.x.x). O registro não guarda
+        nome, CPF, telefone, e-mail, senha nem o conteúdo do que você envia, e é apagado automaticamente depois de
+        90 dias.
+      </P>
 
       <H2>3. Quem vê os seus dados</H2>
       <Table
@@ -156,9 +163,12 @@ export default function PoliticaDePrivacidade() {
       <UL>
         <LI>Os dados da conta ficam guardados enquanto a conta estiver ativa.</LI>
         <LI>
-          Se você pedir a exclusão da conta, apagamos seus dados pessoais. As solicitações já feitas continuam
-          registradas como histórico da gestão pública, mas sem ligação com o seu nome, CPF, telefone ou e-mail.
+          Se você excluir a conta, apagamos seus dados pessoais e as mensagens que você escreveu. As solicitações já
+          feitas continuam registradas como histórico da gestão pública, sem ligação com você; das avaliações fica só
+          a nota. Guardamos apenas um registro técnico de que uma conta foi excluída (data e cidade), sem nenhum dado
+          seu.
         </LI>
+        <LI>O registro de acessos para segurança é apagado depois de 90 dias.</LI>
         <LI>
           Alguns registros podem ser mantidos pelo tempo exigido por lei ou para defesa em processos (LGPD, art. 16).
         </LI>
@@ -170,6 +180,7 @@ export default function PoliticaDePrivacidade() {
         <LI>Conexões criptografadas (HTTPS) em toda comunicação entre o app, o painel e o servidor.</LI>
         <LI>Acesso por perfil: cada pessoa da prefeitura vê só o que o seu papel permite.</LI>
         <LI>Limite de tentativas de login e encerramento das sessões antigas ao trocar a senha.</LI>
+        <LI>Registro de acessos sem dados pessoais, com IP mascarado, guardado por 90 dias.</LI>
       </UL>
 
       <H2>7. Seus direitos</H2>
@@ -182,7 +193,7 @@ export default function PoliticaDePrivacidade() {
         <LI>informação sobre com quem compartilhamos seus dados;</LI>
         <LI>revogação de um consentimento (por exemplo, no Código Rural ou na vitrine);</LI>
         <LI>
-          exclusão da sua conta e dos seus dados, pelo app (Perfil &gt; Excluir minha conta, na próxima versão) ou
+          exclusão da sua conta e dos seus dados, pelo app (Perfil &gt; Excluir minha conta) ou
           pelo passo a passo da página{" "}
           <Link href="/excluir-conta" className="underline font-semibold">
             Excluir conta
