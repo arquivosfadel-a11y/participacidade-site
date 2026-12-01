@@ -68,6 +68,13 @@ export default function PoliticaDePrivacidade() {
         </LI>
       </UL>
 
+      <P>
+        <Strong>Denúncias de conteúdo:</Strong> se você denunciar uma solicitação do mural, guardamos o motivo, o
+        comentário opcional e a ligação com a sua conta, só para evitar denúncias repetidas e abusos. A equipe que analisa
+        vê o motivo e o comentário, mas não quem denunciou, e quem enviou a solicitação também não fica sabendo. Se você
+        excluir a conta, fica só o motivo, sem ligação com você e sem o comentário.
+      </P>
+
       <H3>2.3 Avisos da prefeitura</H3>
       <P>
         Quando a prefeitura publica avisos (Defesa Civil, saúde, obras e outros), registramos se você viu, abriu ou

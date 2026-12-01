@@ -59,6 +59,12 @@ export default function TermosDeUso() {
         Solicitações que desrespeitem estas regras podem ser rejeitadas na validação. Em casos graves ou repetidos, a
         conta pode ser suspensa.
       </P>
+      <P>
+        <Strong>Denúncia de conteúdo:</Strong> no app, qualquer morador pode denunciar uma solicitação do mural que seja
+        ofensiva, falsa ou que exponha dados pessoais de alguém. A equipe da prefeitura analisa e pode ocultar do mural o
+        conteúdo denunciado; com várias denúncias, ele sai do mural até a análise. Quem enviou a solicitação não fica
+        sabendo quem denunciou.
+      </P>
 
       <H2>5. Conteúdo que você envia</H2>
       <P>
