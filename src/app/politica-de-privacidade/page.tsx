@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PoliticaDePrivacidade() {
   return (
-    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="30 de novembro de 2026">
+    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="28 de dezembro de 2026">
       <H2>1. Quem cuida dos seus dados</H2>
       <P>
         O Participa Cidade é um aplicativo e um painel web que ligam o cidadão à prefeitura (ou à câmara municipal) da
@@ -85,7 +85,13 @@ export default function PoliticaDePrivacidade() {
       <H3>2.4 Notificações</H3>
       <P>
         Um <Strong>identificador de notificação</Strong> do seu celular (token de push), usado só para avisar sobre o
-        andamento das suas solicitações e novas mensagens.
+        andamento das suas solicitações, novas mensagens e, nas cidades com Câmara Municipal no app, avisos e lembretes de
+        sessões.
+      </P>
+      <P>
+        <Strong>Avisos e lembretes da Câmara:</Strong> o app envia essas notificações quando você pede (por exemplo, o
+        lembrete de uma sessão) ou quando a Câmara publica um aviso. Guardamos quais lembretes você pediu, só para poder
+        enviá-los. Você pode desativar as notificações a qualquer momento nas configurações do seu aparelho.
       </P>
 
       <H3>2.5 Código Rural e vitrine da agricultura familiar (quando a prefeitura adota)</H3>
@@ -166,7 +172,30 @@ export default function PoliticaDePrivacidade() {
         a LGPD permite (art. 33), com contratos que exigem proteção equivalente.
       </P>
 
-      <H2>5. Por quanto tempo guardamos</H2>
+      <H2>5. Vídeos e transmissões do YouTube</H2>
+      <P>
+        O app exibe vídeos e transmissões ao vivo do canal oficial da Câmara Municipal usando os Serviços de API do
+        YouTube.
+      </P>
+      <UL>
+        <LI>
+          Ao assistir, você concorda com os{" "}
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" className="underline font-semibold">Termos de Serviço do YouTube</a>. O
+          tratamento de dados feito pelo YouTube segue a{" "}
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline font-semibold">Política de Privacidade do Google</a>.
+        </LI>
+        <LI>
+          O Participa Cidade <Strong>não acessa a sua conta do YouTube</Strong> nem coleta dados seus no YouTube. O nosso
+          servidor consulta apenas informações públicas do canal da Câmara: títulos, datas, duração e miniaturas dos
+          vídeos, e se há transmissão ao vivo.
+        </LI>
+        <LI>
+          Você pode gerenciar as permissões de dados da sua conta Google em{" "}
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" className="underline font-semibold">myaccount.google.com/permissions</a>.
+        </LI>
+      </UL>
+
+      <H2>6. Por quanto tempo guardamos</H2>
       <UL>
         <LI>Os dados da conta ficam guardados enquanto a conta estiver ativa.</LI>
         <LI>
@@ -181,7 +210,7 @@ export default function PoliticaDePrivacidade() {
         </LI>
       </UL>
 
-      <H2>6. Como protegemos</H2>
+      <H2>7. Como protegemos</H2>
       <UL>
         <LI>Senhas guardadas com criptografia (bcrypt), nunca em texto.</LI>
         <LI>Conexões criptografadas (HTTPS) em toda comunicação entre o app, o painel e o servidor.</LI>
@@ -190,7 +219,7 @@ export default function PoliticaDePrivacidade() {
         <LI>Registro de acessos sem dados pessoais, com IP mascarado, guardado por 90 dias.</LI>
       </UL>
 
-      <H2>7. Seus direitos</H2>
+      <H2>8. Seus direitos</H2>
       <P>Pela LGPD (art. 18), você pode pedir a qualquer momento:</P>
       <UL>
         <LI>confirmação de que tratamos seus dados e acesso a eles;</LI>
@@ -210,7 +239,7 @@ export default function PoliticaDePrivacidade() {
       </UL>
       <P>Respondemos em até 15 dias. Se preferir, você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).</P>
 
-      <H2>8. Contato</H2>
+      <H2>9. Contato</H2>
       <Box>
         <P>
           Para dúvidas e pedidos sobre os seus dados pessoais, escreva para <a href="mailto:contato2@vetechsystems.com.br" className="underline font-semibold">contato2@vetechsystems.com.br</a>,
@@ -219,7 +248,7 @@ export default function PoliticaDePrivacidade() {
         </P>
       </Box>
 
-      <H2>9. Mudanças nesta política</H2>
+      <H2>10. Mudanças nesta política</H2>
       <P>
         Esta política pode ser atualizada para acompanhar mudanças no sistema ou na lei. A data da última atualização
         fica sempre no topo da página.

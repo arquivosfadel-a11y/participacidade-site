@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermosDeUso() {
   return (
-    <LegalPage eyebrow="Participa Cidade" title="Termos de Uso" updated="30 de novembro de 2026">
+    <LegalPage eyebrow="Participa Cidade" title="Termos de Uso" updated="28 de dezembro de 2026">
       <H2>1. O que é o Participa Cidade</H2>
       <P>
         O Participa Cidade é um canal entre o cidadão e a prefeitura (ou câmara municipal) da sua cidade. Pelo app você
@@ -19,6 +19,10 @@ export default function TermosDeUso() {
       </P>
       <P>Ao criar uma conta ou usar o app, você concorda com estes termos e com a{" "}
         <Link href="/politica-de-privacidade" className="underline font-semibold">Política de Privacidade</Link>.
+      </P>
+      <P>
+        O uso dos vídeos do YouTube no app está sujeito aos{" "}
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" className="underline font-semibold">Termos de Serviço do YouTube</a>.
       </P>
 
       <H2>2. Sua conta</H2>
