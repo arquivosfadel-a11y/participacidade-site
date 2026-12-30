@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PoliticaDePrivacidade() {
   return (
-    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="28 de dezembro de 2026">
+    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="29 de dezembro de 2026">
       <H2>1. Quem cuida dos seus dados</H2>
       <P>
         O Participa Cidade é um aplicativo e um painel web que ligam o cidadão à prefeitura (ou à câmara municipal) da
@@ -159,6 +159,11 @@ export default function PoliticaDePrivacidade() {
             "Entrega das notificações no celular",
             "Token de push e o texto da notificação",
           ],
+          [
+            "Anthropic",
+            "Assistente de IA que ajuda vereadores a redigir indicações e requerimentos (só no modelo câmara)",
+            "Texto do problema e local (rua e bairro), sem dados pessoais do morador",
+          ],
           ["Twilio", "Envio do SMS de verificação, quando ativo", "Número de telefone e código"],
           [
             "OpenStreetMap e apps de mapa",
@@ -170,6 +175,15 @@ export default function PoliticaDePrivacidade() {
       <P>
         Alguns desses fornecedores guardam dados em servidores fora do Brasil. Nesses casos a transferência segue o que
         a LGPD permite (art. 33), com contratos que exigem proteção equivalente.
+      </P>
+
+      <P>
+        <Strong>Assistente de inteligência artificial:</Strong> nas cidades com Câmara Municipal no app, os vereadores
+        podem usar um assistente de IA para redigir documentos, como indicações e requerimentos. Para isso, o texto do
+        problema é enviado ao fornecedor sem os dados pessoais do morador: nome, telefone, e-mail, CPF e endereço
+        residencial não são enviados, e um filtro automático retira do texto os que forem encontrados. Por contrato, o
+        fornecedor não usa esses dados para treinar modelos de IA. O vereador sempre revisa o texto antes de gerar o
+        documento.
       </P>
 
       <H2>5. Vídeos e transmissões do YouTube</H2>
