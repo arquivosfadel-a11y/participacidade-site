@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PoliticaDePrivacidade() {
   return (
-    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="29 de dezembro de 2026">
+    <LegalPage eyebrow="LGPD · Lei nº 13.709/2018" title="Política de Privacidade" updated="30 de dezembro de 2026">
       <H2>1. Quem cuida dos seus dados</H2>
       <P>
         O Participa Cidade é um aplicativo e um painel web que ligam o cidadão à prefeitura (ou à câmara municipal) da
@@ -185,6 +185,20 @@ export default function PoliticaDePrivacidade() {
         fornecedor não usa esses dados para treinar modelos de IA. O vereador sempre revisa o texto antes de gerar o
         documento.
       </P>
+      <UL>
+        <LI>
+          <Strong>Autorização:</Strong> antes do primeiro uso, o vereador vê o que será enviado e a quem, e precisa
+          autorizar. Sem a autorização, nada é enviado, e ele pode escrever o documento manualmente.
+        </LI>
+        <LI>
+          <Strong>Revogação:</Strong> o vereador pode retirar a autorização a qualquer momento no Perfil, no app ou no
+          painel. A partir daí, nada mais é enviado até que ele autorize de novo.
+        </LI>
+        <LI>
+          <Strong>Prazo de guarda:</Strong> a Anthropic apaga os dados recebidos em até 30 dias. A exceção é o conteúdo
+          que viole as regras de uso dela, que pode ser guardado por mais tempo.
+        </LI>
+      </UL>
 
       <H2>5. Vídeos e transmissões do YouTube</H2>
       <P>
